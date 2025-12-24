@@ -1,0 +1,125 @@
+body {
+    background-color: rgb(210, 211, 211);
+    position: relative;
+}
+
+.form {
+    padding: 40px 30px;
+    width: 300px;
+    margin: 0 auto;
+    background-color: beige;
+    border-radius: 30px;
+    position: fixed;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.back {
+    position: absolute;
+    right: 30px;
+    top: 50px;
+    font-weight: 600;
+    color: red;
+    cursor: pointer;
+}
+.btn-page{
+    text-align: center;
+    padding: 20px 0 60px 0;
+}
+.btn-page button{
+    background-color: rgb(193, 172, 212);
+    margin-right: 10px;
+}
+.btn-search{
+    text-align: center;
+}
+.btn-search input{
+    display: block;
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.7);
+    margin: 30px auto;
+}
+.btn-search button{
+    margin-right: 10px;
+}
+button{
+    width: 200px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    font-size: 17px;
+}
+
+.form-btn {
+    width: 100%;
+    background-color: brown;
+    color: wheat;
+}
+
+.page {
+    transition: filter 0.3s ease;
+}
+
+.blur {
+    filter: blur(10px);
+    pointer-events: none;
+}
+
+input,
+textarea {
+    width: 100%;
+    border: none;
+    padding: 8px;
+    background-color: rgba(185, 185, 185, 0.4);
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+label {
+    display: block;
+}
+
+
+
+.error {
+    font-size: 14px;
+    color: red;
+    margin: 0;
+}
+
+.list {
+    width: 700px;
+    margin: 40px auto;
+}
+p{
+    font-size: 18px;
+}
+p span{
+    font-weight: 700;
+    color: brown;
+}
+h1{
+    text-align: center;
+    color: rgb(55, 94, 202);
+}
+
+.reset-btn{
+    background-color: rgb(193, 66, 66);
+    color: whitesmoke;
+}
+.add-btn{
+    background-color: rgb(71, 152, 71);
+    color: whitesmoke;
+}
+.search-btn{
+    background-color: rgb(87, 87, 134);
+    color: whitesmoke;
+}
